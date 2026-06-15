@@ -8,9 +8,10 @@ export const config: ClientConfig = {
     enableSocialSharing: false,
     enableAdvancedSearch: true,
   },
-  modules: ['dashboard', 'reports'],
+  modules: ['dashboard'],
+  plugins: ['reports', 'workorder', 'training'],
   theme: {
-    primaryColor: '#3b82f6', // Blue
+    primaryColor: '#3b82f6',
     secondaryColor: '#1e40af',
     logoUrl: '/logos/client-a.png',
     borderRadius: '0.5rem',

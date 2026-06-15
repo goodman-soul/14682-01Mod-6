@@ -8,9 +8,10 @@ export const config: ClientConfig = {
     enableSocialSharing: true,
     enableAdvancedSearch: false,
   },
-  modules: ['dashboard', 'social-feed'],
+  modules: ['dashboard'],
+  plugins: ['social-feed', 'training'],
   theme: {
-    primaryColor: '#10b981', // Emerald
+    primaryColor: '#10b981',
     secondaryColor: '#065f46',
     logoUrl: '/logos/client-b.png',
     borderRadius: '0.25rem',
