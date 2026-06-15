@@ -2,7 +2,6 @@ import React, { Suspense, lazy, useMemo } from 'react';
 import { Loader2 } from 'lucide-react';
 import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { pluginRegistry } from '@/plugins/registry';
-import { PluginEntryType } from '@/configs/types';
 
 interface MicroAppLoaderProps {
   pluginId: string;
@@ -50,7 +49,7 @@ export const MicroAppLoader: React.FC<MicroAppLoaderProps> = ({ pluginId, fallba
       return lazy(plugin.loader);
     }
 
-    if (plugin.entryType === PluginEntryType.REMOTE) {
+    if (plugin.entryType === 'remote') {
       return lazy(() => loadRemoteModule(plugin.entry));
     }
 
